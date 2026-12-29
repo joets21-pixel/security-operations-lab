@@ -1,0 +1,106 @@
+{
+  "total": 10,
+  "by_priority": {
+    "HIGH": 6,
+    "REVIEW": 1,
+    "NORMAL": 3
+  },
+  "by_queue": {
+    "Security": 5,
+    "IT Operations": 1,
+    "Help Desk": 4
+  },
+  "automated_actions": 0,
+  "tickets": [
+    {
+      "id": "T-002",
+      "kind": "suspected_phishing",
+      "priority": "HIGH",
+      "queue": "Security",
+      "recommended_action": "Do not click or forward links; preserve the report and notify security.",
+      "state": "HUMAN_REVIEW_REQUIRED",
+      "automated_action": false
+    },
+    {
+      "id": "T-003",
+      "kind": "unexpected_mfa",
+      "priority": "HIGH",
+      "queue": "Security",
+      "recommended_action": "Do not approve unexpected prompts; contact the security team using approved channels.",
+      "state": "HUMAN_REVIEW_REQUIRED",
+      "automated_action": false
+    },
+    {
+      "id": "T-006",
+      "kind": "lost_device",
+      "priority": "HIGH",
+      "queue": "Security",
+      "recommended_action": "Notify security and document the device details through approved channels.",
+      "state": "HUMAN_REVIEW_REQUIRED",
+      "automated_action": false
+    },
+    {
+      "id": "T-007",
+      "kind": "service_outage",
+      "priority": "HIGH",
+      "queue": "IT Operations",
+      "recommended_action": "Confirm scope with the service owner and escalate through the incident process.",
+      "state": "HUMAN_REVIEW_REQUIRED",
+      "automated_action": false
+    },
+    {
+      "id": "T-009",
+      "kind": "software_issue",
+      "priority": "HIGH",
+      "queue": "Security",
+      "recommended_action": "Review potential security incident and verify scope.",
+      "state": "HUMAN_REVIEW_REQUIRED",
+      "automated_action": false
+    },
+    {
+      "id": "T-010",
+      "kind": "suspected_account_compromise",
+      "priority": "HIGH",
+      "queue": "Security",
+      "recommended_action": "Escalate for identity verification and incident response; do not request credentials.",
+      "state": "HUMAN_REVIEW_REQUIRED",
+      "automated_action": false
+    },
+    {
+      "id": "T-008",
+      "kind": "unknown",
+      "priority": "REVIEW",
+      "queue": "Help Desk",
+      "recommended_action": "Review and classify the ticket manually.",
+      "state": "HUMAN_REVIEW_REQUIRED",
+      "automated_action": false
+    },
+    {
+      "id": "T-001",
+      "kind": "password_reset",
+      "priority": "NORMAL",
+      "queue": "Help Desk",
+      "recommended_action": "Use the approved password-reset process; never request a password.",
+      "state": "HUMAN_REVIEW_REQUIRED",
+      "automated_action": false
+    },
+    {
+      "id": "T-004",
+      "kind": "software_issue",
+      "priority": "NORMAL",
+      "queue": "Help Desk",
+      "recommended_action": "Record symptoms and relevant error messages; use documented troubleshooting.",
+      "state": "HUMAN_REVIEW_REQUIRED",
+      "automated_action": false
+    },
+    {
+      "id": "T-005",
+      "kind": "access_request",
+      "priority": "NORMAL",
+      "queue": "Help Desk",
+      "recommended_action": "Route to the authorized access approval process; never grant access automatically.",
+      "state": "HUMAN_REVIEW_REQUIRED",
+      "automated_action": false
+    }
+  ]
+}

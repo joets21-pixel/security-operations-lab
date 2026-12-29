@@ -1,0 +1,11 @@
+id,kind,priority,queue,recommended_action,state,automated_action
+T-002,suspected_phishing,HIGH,Security,Do not click or forward links; preserve the report and notify security.,HUMAN_REVIEW_REQUIRED,False
+T-003,unexpected_mfa,HIGH,Security,Do not approve unexpected prompts; contact the security team using approved channels.,HUMAN_REVIEW_REQUIRED,False
+T-006,lost_device,HIGH,Security,Notify security and document the device details through approved channels.,HUMAN_REVIEW_REQUIRED,False
+T-007,service_outage,HIGH,IT Operations,Confirm scope with the service owner and escalate through the incident process.,HUMAN_REVIEW_REQUIRED,False
+T-009,software_issue,HIGH,Security,Review potential security incident and verify scope.,HUMAN_REVIEW_REQUIRED,False
+T-010,suspected_account_compromise,HIGH,Security,Escalate for identity verification and incident response; do not request credentials.,HUMAN_REVIEW_REQUIRED,False
+T-008,unknown,REVIEW,Help Desk,Review and classify the ticket manually.,HUMAN_REVIEW_REQUIRED,False
+T-001,password_reset,NORMAL,Help Desk,Use the approved password-reset process; never request a password.,HUMAN_REVIEW_REQUIRED,False
+T-004,software_issue,NORMAL,Help Desk,Record symptoms and relevant error messages; use documented troubleshooting.,HUMAN_REVIEW_REQUIRED,False
+T-005,access_request,NORMAL,Help Desk,Route to the authorized access approval process; never grant access automatically.,HUMAN_REVIEW_REQUIRED,False

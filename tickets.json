@@ -1,0 +1,12 @@
+[
+ {"id":"T-001","kind":"password_reset","message":"I forgot my password."},
+ {"id":"T-002","kind":"suspected_phishing","message":"I received an email asking for credentials."},
+ {"id":"T-003","kind":"unexpected_mfa","message":"An unexpected MFA prompt appeared."},
+ {"id":"T-004","kind":"software_issue","message":"Spreadsheet application freezes."},
+ {"id":"T-005","kind":"access_request","message":"I need access to the shared training folder."},
+ {"id":"T-006","kind":"lost_device","message":"My training laptop went missing."},
+ {"id":"T-007","kind":"service_outage","message":"Several colleagues cannot access the sample portal."},
+ {"id":"T-008","kind":"unknown","message":"Something looks different on my screen."},
+ {"id":"T-009","kind":"software_issue","message":"I believe my account compromised after a suspicious message."},
+ {"id":"T-010","kind":"suspected_account_compromise","message":"I noticed account activity I do not recognize."}
+]
